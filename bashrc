@@ -14,3 +14,5 @@ export PROMPT_COMMAND="history -a; history -c; history -r; $PROMPT_COMMAND"
 
 ## Silence MacOS bash deprecation warning (https://apple.stackexchange.com/questions/371997)
 export BASH_SILENCE_DEPRECATION_WARNING=1
+
+export LANG="en_US.UTF-8"
